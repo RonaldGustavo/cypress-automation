@@ -1,0 +1,39 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Cypress artifacts
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# Cypress cache
+.cache/
+CypressCache/
+.cypress-cache/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Env files (jangan commit token/credential)
+.env
+.env.local
+.env.test
+.env.development
+.env.production
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage (kalau pakai code coverage plugin)
+coverage/
+.nyc_output/
